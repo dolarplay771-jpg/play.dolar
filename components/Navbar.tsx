@@ -67,7 +67,7 @@ const Navbar: React.FC = () => {
             <Button 
               variant="primary" 
               className="px-8 py-2.5 text-xs font-bold uppercase tracking-wider"
-              href="https://playdolar.com.br/register"
+              href="https://playdolar.com.br/register?affiliate=AQ5YLY5Y"
             >
               Começar
             </Button>
@@ -117,14 +117,14 @@ const Navbar: React.FC = () => {
           <Button 
             variant="primary" 
             className="w-full py-5 text-base shadow-[0_0_30px_rgba(212,175,55,0.2)] mb-4"
-            href="https://playdolar.com.br/register"
+            href="https://playdolar.com.br/register?affiliate=AQ5YLY5Y"
           >
             Começar Agora
           </Button>
           <Button 
             variant="outline" 
             className="w-full py-5 border-white/10 text-white/60"
-            href="https://playdolar.com.br/login"
+            href="https://playdolar.com.br/register?affiliate=AQ5YLY5Y"
           >
             Área do Cliente
           </Button>

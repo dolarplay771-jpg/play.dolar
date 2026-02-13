@@ -90,14 +90,14 @@ const App: React.FC = () => {
             <Button 
               variant="primary" 
               className="w-full sm:w-auto min-w-[200px] shadow-[0_0_40px_-10px_rgba(212,175,55,0.3)] transform-gpu"
-              href="https://playdolar.com.br/register"
+              href="https://playdolar.com.br/register?affiliate=AQ5YLY5Y"
             >
               Criar Conta Gratuita
             </Button>
             <Button 
               variant="outline" 
               className="w-full sm:w-auto min-w-[200px] transform-gpu"
-              href="https://playdolar.com.br/login"
+              href="https://playdolar.com.br/register?affiliate=AQ5YLY5Y"
             >
               Entrar
             </Button>
@@ -457,7 +457,7 @@ const App: React.FC = () => {
                <Button 
                   variant="primary" 
                   className="px-16 py-6 text-lg shadow-[0_0_60px_rgba(212,175,55,0.4)]"
-                  href="https://playdolar.com.br/register"
+                  href="https://playdolar.com.br/register?affiliate=AQ5YLY5Y"
                >
                  Começar Agora
                </Button>
